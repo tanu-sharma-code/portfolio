@@ -40,3 +40,9 @@ footer{text-align:center;margin-top:56px;border-top:1px solid var(--line)}
 .skills h3{margin-bottom:14px}.skills .chips span{background:var(--bg);font-size:.92rem}
 .car .track{animation-duration:12s;animation-timing-function:ease-in-out}
 h2::after{content:"";display:block;width:44px;height:3px;background:var(--accent);margin-top:8px}.cta h2::after{margin-inline:auto}
+
+.edu i,.certs i{font-size:2rem;color:var(--accent);display:block;margin-bottom:10px}.edu .tag{margin-bottom:6px;display:inline-block}.edu h3{margin-top:10px}
+.meta{color:var(--accent-d);font-weight:600;margin:6px 0 0}
+.certs>div{text-align:center;border-top:4px solid var(--accent)}.certs p{margin:4px 0 0}
+
+.car .track{animation:none!important;transform:none}
